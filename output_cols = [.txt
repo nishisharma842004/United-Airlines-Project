@@ -1,0 +1,7 @@
+output_cols = [
+    'company_id', 'flight_number', 'scheduled_departure_date_local',
+    'scheduled_departure_station_code', 'scheduled_arrival_station_code',
+    'difficulty_score', 'difficulty_category', 'ground_time_buffer', 'ssr_count',
+    'transfer_bag_ratio', 'passenger_load'
+]
+df_merged[output_cols].to_csv('test_yourname.csv', index=False)
